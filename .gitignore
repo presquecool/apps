@@ -38,3 +38,19 @@ tmpclaude-*
 
 # Project specific
 package-lock.json
+
+# sanitize baseline
+.mcp.json
+.claude/
+config.json
+
+# allow OG config files
+!og/config.json
+!**/og/config.json
+# Cache
+.cache/
+.eslintcache
+.worktrees/
+
+# Registre npm privé : un .npmrc porte un jeton, jamais un dépôt.
+.npmrc

@@ -106,6 +106,36 @@
       ]
     },
     {
+      "id": "best-of",
+      "name": "Best Of",
+      "subtitle": "Your year or your month on one receipt",
+      "description": "Sum up your year, or your month, on a single printed receipt. One pick per category, then download it or share it by link.",
+      "longDescription": "Best Of sums up your year, or your month, on a printed receipt. Choose from 22 categories such as song, movie, book or favorite place, or add your own, write one pick per line with a detail under it, mark a favorite and sign it. The preview redraws as you type. Download the receipt, a square or a story image, or share it by link: the receipt travels in the address, nothing goes to a server.",
+      "icon": "https://presque.cool/best-of/icons/icon-512.png",
+      "category": ["web", "lifestyle", "entertainment"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/best-of",
+      "homepage": "https://presque.cool/best-of/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/best-of/receipt-editor.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/best-of/mobile-receipt.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Yearly or monthly receipt, current or past period",
+        "22 categories in three groups, plus your own",
+        "A detail line and a favorite mark per pick",
+        "Eight backdrops, transparent included",
+        "Export as receipt, square 1080 x 1080 or story 1080 x 1920 PNG",
+        "Share by link, with no server and no account",
+        "Keyboard shortcuts and reduced motion support",
+        "Bilingual (EN/FR)",
+        "PWA with offline support"
+      ]
+    },
+    {
       "id": "botfactory",
       "name": "botfactory",
       "subtitle": "16 × 16 pixel-art robot builder",

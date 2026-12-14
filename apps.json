@@ -75,7 +75,7 @@
         "Manual regeneration for infinite variations",
         "Save flowers to local library",
         "Export as PNG",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -154,7 +154,7 @@
         "Seed-based deterministic generation",
         "Shareable landscapes via URL",
         "Integrated radio stations (Dreamscapes, Chillwave, Lofi)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -180,7 +180,8 @@
         "Mirrors, beam splitters, and color mixers",
         "Daily puzzles with past days still playable",
         "Scores based on the cost of placed pieces",
-        "Saved boards and best scores"
+        "Saved boards and best scores",
+        "Available in English, French, and German"
       ]
     },
     {
@@ -206,7 +207,7 @@
         "Share via URL (seed and drawings encoded)",
         "Keyboard shortcuts",
         "Glassmorphism HUD with film grain aesthetic",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -263,7 +264,7 @@
         "Custom colors and icons per event",
         "Export/import data as JSON",
         "Data stored locally (IndexedDB)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -318,7 +319,8 @@
         "Hand-drawn Humation artwork by @mnmyw",
         "Five customizable colors",
         "Local favorites and shareable links",
-        "PNG export with an optional transparent background"
+        "PNG export with an optional transparent background",
+        "Available in English, French, and German"
       ]
     },
     {
@@ -344,7 +346,7 @@
         "Interactive dot grid with hover tooltips",
         "Collapsible stats bar with passed/remaining counts",
         "10 accent color presets (OKLCH-based)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -372,7 +374,7 @@
         "Save landscapes to local library",
         "Export as PNG with customizable message overlays",
         "Shareable via URL",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -401,7 +403,7 @@
         "Customizable color palettes (Default, Pastel, Neon, Ocean)",
         "Detailed session and all-time statistics",
         "Sound effects",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -428,7 +430,7 @@
         "Procedural plant growth algorithms",
         "Save gardens to local library",
         "Export as PNG",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -513,7 +515,8 @@
         "Custom expressions, accessories, backgrounds, and frames",
         "Animated and interactive previews",
         "Local collection and reproducible share links",
-        "PNG and animated GIF exports"
+        "PNG and animated GIF exports",
+        "Available in English, French, and German"
       ]
     },
     {
@@ -564,7 +567,7 @@
         "Coverage from 1965 to 2025",
         "Browse by year, series, or creator",
         "Full-text search powered by Pagefind",
-        "Bilingual interface (EN/FR)",
+        "Available in English",
         "Data from the defunct Marvel Developer API",
         "PWA with offline support"
       ]
@@ -591,7 +594,7 @@
         "Configurable episode number display",
         "Authentic Evangelion aesthetic with NERV branding and hazard stripes",
         "High-resolution PNG export",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -618,6 +621,7 @@
         "Directional port system (North, East, South, West)",
         "Nodes can override opponent flux tiles",
         "Victory by connecting your edge to the opposite side",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -646,7 +650,7 @@
         "Custom color palettes",
         "Save landscapes as PNG",
         "Shareable via URL",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -674,7 +678,7 @@
         "Filter by type (single or dual type)",
         "Detailed view: stats, evolution chain, type matchups, abilities",
         "Stats radar chart visualization",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -683,7 +687,7 @@
       "name": "Radial Clock",
       "subtitle": "Time as concentric rings",
       "description": "A radial clock that visualizes time as concentric rings, from fast cycles to slow cycles.",
-      "longDescription": "Radial Clock is a visualization of time as concentric rings. Seven rings display seconds, minutes, hours, day of week, week, month, and year progress. Interactive tooltips on hover, bilingual interface (EN/FR), theme switching.",
+      "longDescription": "Radial Clock is a visualization of time as concentric rings. Seven rings display seconds, minutes, hours, day of week, week, month, and year progress. Interactive tooltips on hover, interface in English, French, and German, theme switching.",
       "icon": "https://presque.cool/radial-clock/icons/icon-512.png",
       "category": ["web", "utilities", "graphics-design"],
       "platform": "Web",
@@ -698,7 +702,7 @@
       "features": [
         "7 concentric time rings (seconds to year)",
         "Interactive tooltips on hover",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "Light/dark/system theme",
         "PWA with offline support"
       ]
@@ -727,7 +731,7 @@
         "Export as PNG (multiple sizes) or SVG",
         "SVG API endpoint for direct integration",
         "Shareable via URL hash",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -760,7 +764,7 @@
         "Grades from D to S based on theoretical maximum",
         "Date navigation to replay past puzzles",
         "Shareable result link",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -788,7 +792,7 @@
         "Roguelite blessings between runs",
         "Pity system for food/coin/enemy spawn balancing",
         "Procedural audio with Web Audio API (no audio files)",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -814,7 +818,8 @@
         "Day, week, month, and year dials",
         "Single clock and four-clock layouts",
         "Optional labels",
-        "Light and dark themes"
+        "Light and dark themes",
+        "Available in English, French, and German"
       ]
     },
     {
@@ -842,7 +847,7 @@
         "Confetti celebration on selection",
         "Direct Google Maps link to nearby restaurants",
         "Rotating taglines on each visit",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -872,7 +877,7 @@
         "Helmet visibility rules",
         "Export as PNG or SVG",
         "URL-based avatar sharing",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -902,7 +907,7 @@
         "Share captured frames via URL",
         "Screen Wake Lock support",
         "Landscape orientation lock",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     },
@@ -928,7 +933,8 @@
         "Countdown timer to selected Star Wars dates",
         "Animated edge toggle",
         "Blinking indicator lights",
-        "Respects prefers-reduced-motion"
+        "Respects prefers-reduced-motion",
+        "Available in English, French, and German"
       ]
     },
     {
@@ -953,7 +959,8 @@
         "Eight dungeon levels and a Guardian",
         "Food and gem management",
         "Camp choices and skills between levels",
-        "Endless descent after the first win"
+        "Endless descent after the first win",
+        "Available in English, French, and German"
       ]
     },
     {
@@ -1013,7 +1020,7 @@
         "Export as PNG, animated GIF, or spritesheet",
         "Undo/redo, zoom, fullscreen, keyboard shortcuts",
         "Save slots with local persistence",
-        "Bilingual (EN/FR)",
+        "Available in English, French, and German",
         "PWA with offline support"
       ]
     }

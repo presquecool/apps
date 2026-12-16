@@ -607,6 +607,34 @@
       ]
     },
     {
+      "id": "mcucountdown",
+      "name": "MCU Countdown",
+      "subtitle": "Marvel release dates on a TVA monitor",
+      "description": "Count down to US releases of MCU movies and Disney+ shows on an amber screen inspired by Loki.",
+      "longDescription": "Pick a movie or series and watch the timeline beneath the clock. In the last 24 hours before release, a branch splits off and climbs toward the red line. At local midnight it reaches the line, the monitor turns green and the timer starts counting up. Select Loki to see how long it’s been since the first season premiered.",
+      "icon": "https://presque.cool/mcucountdown/icons/icon-512.png",
+      "category": ["web", "entertainment", "utilities"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/mcucountdown/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/mcucountdown/countdown.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/mcucountdown/mobile-elapsed.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "US theatrical releases and selected Disney+ premieres",
+        "Animated timeline and seven-segment clock",
+        "Links to MCU Sacred Timeline as soon as a title has a page",
+        "A shareable link for each release in each language",
+        "Fullscreen, high contrast and reduced motion",
+        "Available in English, French, and German",
+        "Installable and available offline after the first visit"
+      ]
+    },
+    {
       "id": "neon-gen",
       "name": "NEON:GEN",
       "subtitle": "Evangelion-style episode title cards",
@@ -1003,9 +1031,9 @@
     {
       "id": "starwarscountdown",
       "name": "Star Wars Countdown",
-      "subtitle": "Sci-fi countdown timer",
-      "description": "A Star Wars countdown timer with a sci-fi target reticle visualization.",
-      "longDescription": "Star Wars Countdown is a countdown timer with a sci-fi target reticle visualization inspired by the Star Wars universe. Set your countdown, watch the reticle animate, and feel the tension build.",
+      "subtitle": "Count down on the Yavin radar",
+      "description": "Track Star Wars releases, conventions and Star Wars Day on a radar console inspired by the Battle of Yavin.",
+      "longDescription": "Choose an event and watch the red sector grow on the Death Star’s targeting display. A seven-segment clock counts down the days, hours, minutes and seconds. At local midnight, the console turns green and the timer starts counting up. Share a link before Star Wars Celebration and open it again later to see how long it’s been.",
       "icon": "https://presque.cool/starwarscountdown/icons/icon-512.png",
       "category": ["web", "entertainment", "utilities"],
       "platform": "Web",
@@ -1014,16 +1042,18 @@
       "github": "https://github.com/presquecool/starwarscountdown",
       "homepage": "https://presque.cool/starwarscountdown/",
       "screenshots": [
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/starwarscountdown/countdown.jpg"
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/starwarscountdown/countdown.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/starwarscountdown/mobile-elapsed.jpg"
       ],
       "language": "TypeScript",
       "features": [
-        "Target reticle with randomized edge patterns",
-        "Countdown timer to selected Star Wars dates",
-        "Animated edge toggle",
-        "Blinking indicator lights",
-        "Respects prefers-reduced-motion",
-        "Available in English, French, and German"
+        "35 events covering movies, series, games and fan celebrations",
+        "Animated Yavin radar with an orbital progress indicator",
+        "Previous and next event controls",
+        "A shareable link for each event in each language",
+        "High contrast and reduced motion",
+        "Available in English, French, and German",
+        "Installable and available offline after the first visit"
       ]
     },
     {

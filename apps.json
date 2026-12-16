@@ -20,6 +20,10 @@
       "name": "Entertainment"
     },
     {
+      "id": "music",
+      "name": "Music"
+    },
+    {
       "id": "utilities",
       "name": "Utilities"
     },
@@ -606,8 +610,8 @@
       "id": "neon-gen",
       "name": "NEON:GEN",
       "subtitle": "Evangelion-style episode title cards",
-      "description": "Generate Evangelion-style episode title cards. Type, customize, and export.",
-      "longDescription": "NEON:GEN is an Episode Title Card Output System. Generate Evangelion-style title cards with custom text, colors, and typography. Perfect for social media, video intros, or just for fun.",
+      "description": "Pick an episode, rewrite the title and export your own 16:9 card as a PNG.",
+      "longDescription": "Open the episode browser in MAGI-02 and choose one of the 26 Neon Genesis Evangelion title cards. Replace the series name, episode number and title, then try orange lettering on black. The preview updates as you type. Share a link to the editable card or save just the image.",
       "icon": "https://presque.cool/neon-gen/icons/icon-512.png",
       "category": ["web", "entertainment", "graphics-design"],
       "platform": "Web",
@@ -616,16 +620,72 @@
       "github": "https://github.com/presquecool/neon-gen",
       "homepage": "https://presque.cool/neon-gen/",
       "screenshots": [
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-gen/title-card-editor.jpg"
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-gen/title-card-editor.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-gen/mobile-title-card-editor.jpg"
       ],
       "language": "TypeScript",
       "features": [
-        "Episode title customization: Japanese (kanji/kana) and English",
-        "Configurable episode number display",
-        "Authentic Evangelion aesthetic with NERV branding and hazard stripes",
-        "High-resolution PNG export",
-        "Available in English, French, and German",
-        "PWA with offline support"
+        "26 episode presets and three editable text areas",
+        "Japanese and Latin lettering with separate sizing for kana and kanji",
+        "Six color combinations, two title fonts and independent line alignment",
+        "Shareable editing links and 1024 × 576 PNG export",
+        "Available in English",
+        "Installable and available offline after the first visit"
+      ]
+    },
+    {
+      "id": "neon-time",
+      "name": "NEON:TIME",
+      "subtitle": "World clock, timers and focus sessions",
+      "description": "Run several timers at once, compare lap times and track a week of focused work on an Evangelion-inspired clock.",
+      "longDescription": "Start a three-minute countdown in MAGI-01 and switch to the world clock. The timer keeps running while you check the time in Tokyo, London and New York. Each of the seven modes has its own color, from the red countdown to the blue stopwatch. Hide the controls to fill the screen with the clock.",
+      "icon": "https://presque.cool/neon-time/icons/icon-512.png",
+      "category": ["web", "utilities", "productivity"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/neon-time/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-time/countdown.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-time/mobile-world-clock.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Local and world clocks with milliseconds",
+        "Multiple named timers and a stopwatch that marks the fastest lap",
+        "Focus sessions, timed breaks and a seven-day activity log",
+        "Custom work and rest intervals",
+        "Recurring alarms with optional sound while the page is open and the device is awake",
+        "Available in English",
+        "Installable and available offline after the first visit"
+      ]
+    },
+    {
+      "id": "neon-wave",
+      "name": "NEON:WAVE",
+      "subtitle": "Live radio with three audio visualizers",
+      "description": "Tune in to 21 BoxRadio stations and watch the music as a frequency spectrum, a waveform or a stereo display.",
+      "longDescription": "Tune MAGI-03 to channel 04 for Dreamscapes. Switch from Spectrum to Wave without interrupting the broadcast, or open Stereo to compare the left and right channels. Turn the volume down to zero and the meters keep moving. Press Pause to disconnect, then Play to rejoin the live broadcast.",
+      "icon": "https://presque.cool/neon-wave/icons/icon-512.png",
+      "category": ["web", "music", "entertainment"],
+      "platform": "Web",
+      "requirements": "A modern browser and an internet connection for live radio",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/neon-wave/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-wave/live-spectrum.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/neon-wave/mobile-waveform.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "21 live stations including Dreamscapes, Chillwave and Japan City Pop",
+        "Spectrum, Wave and Stereo views with left and right levels in decibels",
+        "Volume percentage, mute and keyboard controls",
+        "Favorites, last station and volume saved on this device",
+        "Direct playback without visualizations if the audio relay is unavailable",
+        "Installable with an English interface"
       ]
     },
     {

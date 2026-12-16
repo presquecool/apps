@@ -914,13 +914,13 @@
     {
       "id": "starwarsbinoculars",
       "name": "Star Wars Binoculars",
-      "subtitle": "Star Wars HUD overlay on your live camera feed",
-      "description": "Real-time Star Wars binoculars HUD overlay on your mobile camera feed. Animated clip-path borders, scrolling GPS ticker, clock, and FPS. Inspired by The Mandalorian S01E01.",
-      "longDescription": "Star Wars Binoculars overlays a faithful HUD inspired by the binoculars seen in The Mandalorian S01E01 on top of your device's live camera feed. Features animated augmented-ui clip-path borders, a dynamic tracking ticker with GPS coordinates, clock and FPS, language switching, Screen Wake Lock support, and a capture gallery to save and share screenshots.",
+      "subtitle": "16 animated Star Wars viewfinders",
+      "description": "Scan the dunes of Tatooine through Luke’s binoculars or try all 16 Star Wars viewfinders on your live camera feed.",
+      "longDescription": "Zoom in on the dunes, then switch from Luke’s binoculars to the pilot’s view in The Mandalorian. The colors, markings and readouts change while your framing stays the same. Open References to compare the viewfinders with 47 stills from 18 scenes. Take a shot with the viewfinder in place and the controls hidden, then download it from the gallery or share it from your device.",
       "icon": "https://presque.cool/starwarsbinoculars/icons/icon-512.png",
       "category": ["web", "entertainment", "utilities"],
       "platform": "Web",
-      "requirements": "Any modern browser with camera access",
+      "requirements": "Modern browser. Camera access is optional.",
       "price": "Free",
       "github": "https://github.com/presquecool/starwarsbinoculars",
       "homepage": "https://presque.cool/starwarsbinoculars/",
@@ -930,15 +930,14 @@
       ],
       "language": "TypeScript",
       "features": [
-        "Live camera feed with HUD overlay",
-        "Scrolling ticker: GPS coordinates, clock, FPS",
-        "Front/back camera switching",
-        "Capture gallery with save slots",
-        "Share captured frames via URL",
-        "Screen Wake Lock support",
-        "Landscape orientation lock",
-        "Available in English, French, and German",
-        "PWA with offline support"
+        "16 animated viewfinders from Star Wars films and series",
+        "Moving desert panorama or live video from either camera",
+        "Up to 5× zoom and a pause button for the animations",
+        "47 reference stills from 18 scenes",
+        "Local gallery for up to 9 captures",
+        "Download shots or share them on supported devices",
+        "Available in English and French",
+        "Installable from Settings and available offline after the first visit"
       ]
     },
     {

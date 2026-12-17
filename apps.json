@@ -219,6 +219,38 @@
       ]
     },
     {
+      "id": "clack",
+      "name": "Clack///",
+      "subtitle": "A wall of 132 flaps and a dot matrix",
+      "description": "Draw a sunrise on a wall of flipping tiles. Type a welcome message or show six world clocks on your TV. Use your phone as the remote.",
+      "longDescription": "Clack/// opens in Wall mode. Paint a heart in red or write WELCOME HOME, SAM! across the black flaps. Switch to Station and change PLATFORM 07 to PLATFORM 08. One click. Change it back and the drum has to go all the way around. In Matrix mode, pick six cities and watch the minutes roll up in orange dots.",
+      "icon": "https://presque.cool/clack/icons/icon-512.png",
+      "category": ["web", "utilities", "entertainment"],
+      "platform": "Web",
+      "requirements": "A modern browser. Remote control requires a network connection and WebRTC.",
+      "price": "Free",
+      "github": "https://github.com/presquecool/clack",
+      "homepage": "https://presque.cool/clack/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/split-flap.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/matrix.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/station.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/drawing.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/mobile-compose.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/clack/mobile-wall.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Write up to six lines of 22 characters each",
+        "Draw with eight colors or edit a pattern",
+        "Choose six of 39 cities and a 12-hour or 24-hour clock",
+        "Adjust the speed, delay between tiles and sound volume",
+        "Pair one phone at a time and approve it on the TV",
+        "Use the local board offline after the first visit",
+        "Available in English and French"
+      ]
+    },
+    {
       "id": "cosmographe",
       "name": "Cosmographe",
       "subtitle": "Draw constellations on a seed-based star field",
@@ -300,6 +332,35 @@
         "Data stored locally (IndexedDB)",
         "Available in English, French, and German",
         "PWA with offline support"
+      ]
+    },
+    {
+      "id": "diapo",
+      "name": "Diapo",
+      "subtitle": "Markdown slides you can edit on screen",
+      "description": "Write a presentation in Markdown or edit the words right on the slide. Present full screen and send the whole deck in a link.",
+      "longDescription": "The first slide says “Hello, Camille!” Click Camille and type your own name. Try a different color palette, drag a thumbnail to move a slide, then type three hyphens on a line to add another. The Markdown updates as you work. Diapo saves your projects in your browser. Anyone with the link can open the presentation and save a separate copy. No account required.",
+      "icon": "https://presque.cool/diapo/icons/icon-512.png",
+      "category": ["web", "productivity", "education"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/diapo/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/diapo/editor.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/diapo/mobile-editor.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Select text on a slide to apply bold, italics or strikethrough",
+        "Name color palettes and reuse them across slides",
+        "Choose a font for the deck or change it on a single slide",
+        "Count down to a date or set a timer for an exercise",
+        "Advance slides by hand, on a schedule or in a loop",
+        "Keep colors, fonts and timing settings when you copy the Markdown",
+        "Available in English and French",
+        "Works offline after the first visit"
       ]
     },
     {
@@ -469,6 +530,37 @@
       ]
     },
     {
+      "id": "happybottts",
+      "name": "HappyBottts",
+      "subtitle": "Robot avatar workshop",
+      "description": "Try a pair of eyes, swap the antenna for horns and send a friend a link to your robot.",
+      "longDescription": "Build a robot from 53 parts drawn by Pablo Stanley for Bottts. Each thumbnail shows how a part looks on your robot. Lock the pieces you like and shuffle the rest. Save up to 24 designs on this device or download an avatar with a transparent background. The first prototype dates to May 2018. I rebuilt the editor in May 2023 and redesigned the workshop in May 2026.",
+      "icon": "https://presque.cool/happybottts/icons/icon-512.png",
+      "category": [
+        "web",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/happybottts/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/happybottts/robot-workshop.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/happybottts/mobile-robot-workshop.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Six groups of parts, with artwork adapted for SVG by DiceBear",
+        "22 paint colors, custom colors and transparent backgrounds",
+        "Square, rounded and circular frames",
+        "Shareable links that reopen the same robot",
+        "SVG export and PNGs from 256 to 2,048 pixels",
+        "Available in English and French",
+        "Works offline after the first visit"
+      ]
+    },
+    {
       "id": "kao-z",
       "name": "Kao-Z",
       "subtitle": "Japanese-inspired avatar generator",
@@ -524,6 +616,35 @@
         "Share results via native share or clipboard",
         "Bilingual (EN/FR)",
         "PWA with offline support"
+      ]
+    },
+    {
+      "id": "koi-pond",
+      "name": "Koi Pond",
+      "subtitle": "A pond under the maples",
+      "description": "Tap the water and watch the koi turn as ripples spread between the lily pads. Set their pace or hide the controls.",
+      "longDescription": "Follow a single koi through a turn, from the tip of its nose to the last flick of its tail. Try three slow swimmers in open water or let two dozen weave between the lilies. Send a friend a link to the pond you made. It opens with the same arrangement and leaves their own preferences intact.",
+      "icon": "https://presque.cool/koi-pond/icons/icon-512.png",
+      "category": ["web", "entertainment", "lifestyle"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/koi-pond/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/koi-pond/pond.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/koi-pond/mobile-pond.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Set 3 to 24 koi swimming at one of three speeds",
+        "Tap or click the water to make ripples",
+        "Show or hide the lily pads",
+        "Pause the pond or hide the controls",
+        "Share the starting arrangement and pond settings by link",
+        "High contrast, reduced motion and keyboard controls",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
       ]
     },
     {
@@ -887,6 +1008,36 @@
       ]
     },
     {
+      "id": "road-rage",
+      "name": "Road Rage",
+      "subtitle": "Four lanes. One crash ends the run.",
+      "description": "The car with the two ivory stripes is yours. Slip past traffic for extra points, then try the same stretch of highway again to beat your score.",
+      "longDescription": "You're about to pass a car when its turn signal starts blinking. Brake and let it in, or squeeze through the gap? Every 500 metres the traffic gets heavier and the pace picks up. Rain makes it harder to stop. After a crash, replay the road to find out what would have happened if you'd changed lanes a little earlier.",
+      "icon": "https://presque.cool/road-rage/icons/icon-512.png",
+      "category": ["web", "games"],
+      "platform": "Web",
+      "requirements": "A WebGL 2 browser with a keyboard or touch screen",
+      "price": "Free",
+      "github": "https://github.com/presquecool/road-rage",
+      "homepage": "https://presque.cool/road-rage/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/road-rage/highway.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/road-rage/mobile-highway.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/road-rage/mobile-night.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Earn points for distance, overtakes and close passes",
+        "Replay the same traffic or start on a new road",
+        "Drive through daylight, night, rain and fog",
+        "Steer with a keyboard, touch buttons or swipes",
+        "Choose a paint colour and turn on the optional internet radio",
+        "High contrast and reduced motion settings",
+        "Available in English and French",
+        "Play offline once the game is cached. Radio requires a connection."
+      ]
+    },
+    {
       "id": "slide-sorcery",
       "name": "Slide & Sorcery",
       "subtitle": "4x4 dungeon crawler inspired by 2048",
@@ -1057,6 +1208,33 @@
       ]
     },
     {
+      "id": "trace",
+      "name": "Tracé",
+      "subtitle": "Draw a portrait with light and ink",
+      "description": "Turn a face and move the light. Watch black lines grow, break apart and join up again as the shadows shift.",
+      "longDescription": "Move the light across the nose and watch the shadow change sides. Adjust the spacing and weight of the ink, or switch to white lines on black. Save the portrait on your device, send someone a link they can edit or download a loop of the head turning.",
+      "icon": "https://presque.cool/trace/icons/icon-512.png",
+      "category": ["web", "graphics-design"],
+      "platform": "Web",
+      "requirements": "A browser with WebGL 2",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/trace/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/trace/portrait-studio.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/trace/mobile-portrait-studio.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Adjust the face, perspective, lighting and ink",
+        "Save up to 24 portraits on your device and share editable links",
+        "Download an SVG or a square PNG at 540, 1080 or 2160 pixels",
+        "Animate the face or the light in a 48-frame GIF",
+        "Available in English and French",
+        "Works offline once the portrait model is cached"
+      ]
+    },
+    {
       "id": "vaultcrawl",
       "name": "Vaultcrawl",
       "subtitle": "An eight-level roguelike card game",
@@ -1141,6 +1319,34 @@
         "Save slots with local persistence",
         "Available in English, French, and German",
         "PWA with offline support"
+      ]
+    },
+    {
+      "id": "wow-signal",
+      "name": "Wow! Signal",
+      "subtitle": "Animated prints from an alien computer",
+      "description": "Type a phrase and watch an alien instrument panel come to life on paper. Save a frame or export the whole loop as a GIF.",
+      "longDescription": "Try 06EQUJ50. A grid of blue faces blinks beside a field of moving lines. Switch to columns and the same phrase gives you a different arrangement of instruments. Lock the inks you like, then generate another signal. Share a link so someone else can open your print and experiment with their own settings.",
+      "icon": "https://presque.cool/wow-signal/icons/icon-512.png",
+      "category": ["web", "graphics-design", "entertainment"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/wow-signal/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wow-signal/print-workshop.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wow-signal/mobile-print-workshop.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Generate repeatable prints from a phrase or a seed",
+        "Choose from six ink pairs, four papers, four layouts and three density levels",
+        "Lock individual settings across prints",
+        "Share a link to the exact composition",
+        "Export a 2160 × 2160 PNG or a 720 × 720 animated GIF with a 12-second loop",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
       ]
     }
   ]

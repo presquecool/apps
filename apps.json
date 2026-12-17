@@ -303,6 +303,35 @@
       ]
     },
     {
+      "id": "diapo",
+      "name": "Diapo",
+      "subtitle": "Markdown slides you can edit on screen",
+      "description": "Write a presentation in Markdown or edit the words right on the slide. Present full screen and send the whole deck in a link.",
+      "longDescription": "The first slide says “Hello, Camille!” Click Camille and type your own name. Try a different color palette, drag a thumbnail to move a slide, then type three hyphens on a line to add another. The Markdown updates as you work. Diapo saves your projects in your browser. Anyone with the link can open the presentation and save a separate copy. No account required.",
+      "icon": "https://presque.cool/diapo/icons/icon-512.png",
+      "category": ["web", "productivity", "education"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/diapo/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/diapo/editor.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/diapo/mobile-editor.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Select text on a slide to apply bold, italics or strikethrough",
+        "Name color palettes and reuse them across slides",
+        "Choose a font for the deck or change it on a single slide",
+        "Count down to a date or set a timer for an exercise",
+        "Advance slides by hand, on a schedule or in a loop",
+        "Keep colors, fonts and timing settings when you copy the Markdown",
+        "Available in English and French",
+        "Works offline after the first visit"
+      ]
+    },
+    {
       "id": "dice-roller",
       "name": "Dice Roller",
       "subtitle": "Provably fair dice for tabletop RPGs",

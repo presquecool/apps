@@ -1142,6 +1142,34 @@
         "Available in English, French, and German",
         "PWA with offline support"
       ]
+    },
+    {
+      "id": "wow-signal",
+      "name": "Wow! Signal",
+      "subtitle": "Animated prints from an alien computer",
+      "description": "Type a phrase and watch an alien instrument panel come to life on paper. Save a frame or export the whole loop as a GIF.",
+      "longDescription": "Try 06EQUJ50. A grid of blue faces blinks beside a field of moving lines. Switch to columns and the same phrase gives you a different arrangement of instruments. Lock the inks you like, then generate another signal. Share a link so someone else can open your print and experiment with their own settings.",
+      "icon": "https://presque.cool/wow-signal/icons/icon-512.png",
+      "category": ["web", "graphics-design", "entertainment"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/wow-signal/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wow-signal/print-workshop.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wow-signal/mobile-print-workshop.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Generate repeatable prints from a phrase or a seed",
+        "Choose from six ink pairs, four papers, four layouts and three density levels",
+        "Lock individual settings across prints",
+        "Share a link to the exact composition",
+        "Export a 2160 × 2160 PNG or a 720 × 720 animated GIF with a 12-second loop",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
+      ]
     }
   ]
 }

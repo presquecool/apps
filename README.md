@@ -4,7 +4,7 @@ App catalog for [WVW (World Vibe Web)](https://wvw.dev/), the distributed app st
 
 ## What is this?
 
-This repo hosts the `apps.json` file that declares all Presque Cool apps to WVW. The WVW indexer fetches this file every 6 hours to update the store listing.
+This repo hosts the `apps.json` file that lists selected Presque Cool projects for WVW. The WVW indexer fetches this file every 6 hours to update the store listing.
 
 ## How it works
 
@@ -23,7 +23,7 @@ Edit `apps.json` and follow the existing structure. Required fields per app:
 - `category` — array of [valid WVW categories](https://github.com/nicedoc/wvw.dev/blob/master/DISTRIBUTE.md)
 - `platform` — `"Web"` for all current apps
 - `price` — `"Free"` for all current apps
-- `github` — public repo URL
+- `github` — repository URL
 - `homepage` — live URL
 
 Optional: `icon`, `iconEmoji`, `longDescription`, `features`, `language`.

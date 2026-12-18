@@ -498,6 +498,37 @@
       ]
     },
     {
+      "id": "happybottts",
+      "name": "HappyBottts",
+      "subtitle": "Robot avatar workshop",
+      "description": "Try a pair of eyes, swap the antenna for horns and send a friend a link to your robot.",
+      "longDescription": "Build a robot from 53 parts drawn by Pablo Stanley for Bottts. Each thumbnail shows how a part looks on your robot. Lock the pieces you like and shuffle the rest. Save up to 24 designs on this device or download an avatar with a transparent background. The first prototype dates to May 2018. I rebuilt the editor in May 2023 and redesigned the workshop in May 2026.",
+      "icon": "https://presque.cool/happybottts/icons/icon-512.png",
+      "category": [
+        "web",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/happybottts/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/happybottts/robot-workshop.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/happybottts/mobile-robot-workshop.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Six groups of parts, with artwork adapted for SVG by DiceBear",
+        "22 paint colors, custom colors and transparent backgrounds",
+        "Square, rounded and circular frames",
+        "Shareable links that reopen the same robot",
+        "SVG export and PNGs from 256 to 2,048 pixels",
+        "Available in English and French",
+        "Works offline after the first visit"
+      ]
+    },
+    {
       "id": "kao-z",
       "name": "Kao-Z",
       "subtitle": "Japanese-inspired avatar generator",

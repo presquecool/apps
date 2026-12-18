@@ -587,6 +587,35 @@
       ]
     },
     {
+      "id": "koi-pond",
+      "name": "Koi Pond",
+      "subtitle": "A pond under the maples",
+      "description": "Tap the water and watch the koi turn as ripples spread between the lily pads. Set their pace or hide the controls.",
+      "longDescription": "Follow a single koi through a turn, from the tip of its nose to the last flick of its tail. Try three slow swimmers in open water or let two dozen weave between the lilies. Send a friend a link to the pond you made. It opens with the same arrangement and leaves their own preferences intact.",
+      "icon": "https://presque.cool/koi-pond/icons/icon-512.png",
+      "category": ["web", "entertainment", "lifestyle"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/koi-pond/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/koi-pond/pond.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/koi-pond/mobile-pond.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Set 3 to 24 koi swimming at one of three speeds",
+        "Tap or click the water to make ripples",
+        "Show or hide the lily pads",
+        "Pause the pond or hide the controls",
+        "Share the starting arrangement and pond settings by link",
+        "High contrast, reduced motion and keyboard controls",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
+      ]
+    },
+    {
       "id": "littlecompanion",
       "name": "littlecompanion",
       "subtitle": "An animated animal avatar from a name",

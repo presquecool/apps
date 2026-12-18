@@ -1146,6 +1146,33 @@
       ]
     },
     {
+      "id": "trace",
+      "name": "Tracé",
+      "subtitle": "Draw a portrait with light and ink",
+      "description": "Turn a face and move the light. Watch black lines grow, break apart and join up again as the shadows shift.",
+      "longDescription": "Move the light across the nose and watch the shadow change sides. Adjust the spacing and weight of the ink, or switch to white lines on black. Save the portrait on your device, send someone a link they can edit or download a loop of the head turning.",
+      "icon": "https://presque.cool/trace/icons/icon-512.png",
+      "category": ["web", "graphics-design"],
+      "platform": "Web",
+      "requirements": "A browser with WebGL 2",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/trace/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/trace/portrait-studio.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/trace/mobile-portrait-studio.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Adjust the face, perspective, lighting and ink",
+        "Save up to 24 portraits on your device and share editable links",
+        "Download an SVG or a square PNG at 540, 1080 or 2160 pixels",
+        "Animate the face or the light in a 48-frame GIF",
+        "Available in English and French",
+        "Works offline once the portrait model is cached"
+      ]
+    },
+    {
       "id": "vaultcrawl",
       "name": "Vaultcrawl",
       "subtitle": "An eight-level roguelike card game",

@@ -980,33 +980,6 @@
       ]
     },
     {
-      "id": "puzzle-gallery",
-      "name": "Puzzle Gallery",
-      "subtitle": "Painted by logic",
-      "description": "Match colours along edges and at corners to finish a geometric painting. Give it a title, sign it and hang it in your gallery.",
-      "longDescription": "Four pieces make a red circle on a blue and white canvas. Finish the first painting and you’ll recognise the app icon. Walk through three rooms of puzzles, then come back for the daily canvas. Send a friend the link with your time to beat. Even after midnight, the link opens the same puzzle.",
-      "icon": "https://presque.cool/puzzle-gallery/icons/icon-512.png",
-      "category": ["web", "games", "graphics-design"],
-      "platform": "Web",
-      "requirements": "A modern browser",
-      "price": "Free",
-      "github": "https://github.com/presquecool/apps",
-      "homepage": "https://presque.cool/puzzle-gallery/",
-      "screenshots": [
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/studio.jpg",
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/gallery.jpg"
-      ],
-      "language": "TypeScript",
-      "features": [
-        "Solve 30 paintings across three gallery rooms",
-        "Play a daily puzzle from a cycle of 403 works",
-        "Use pattern guides to tell colours apart",
-        "Save a signed painting as a PNG or a phone wallpaper",
-        "Play offline after the first visit",
-        "Available in English and French"
-      ]
-    },
-    {
       "id": "radial-clock",
       "name": "Radial Clock",
       "subtitle": "Time as concentric rings",

@@ -58,6 +58,36 @@
   ],
   "apps": [
     {
+      "id": "12moves",
+      "name": "12 Moves",
+      "subtitle": "Twelve digits become a chess-drawn symbol",
+      "description": "Type twelve digits and five chess pieces draw a symmetrical symbol. Replay each move and download it as an SVG or a PNG.",
+      "longDescription": "Start with 0836 6813 1698. A king takes the first move and a knight the twelfth. The squares where the pieces land form half the symbol. Open the construction to stop at any of the fifteen steps. Change the final 8 to a 5 and a bishop finishes the drawing instead: the symbol stays the same. Send a link and the same twelve moves open. Adapted from the graphic study by 深鳴 紋.",
+      "icon": "https://presque.cool/12moves/icons/icon-512.png",
+      "category": ["web", "graphics-design", "entertainment"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/12moves/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/12moves/symbol.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/12moves/construction.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/12moves/mobile-symbol.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Draw a symbol from any twelve digits",
+        "Step through twelve moves and three finishing stages",
+        "Compare six variations and your recent drawings",
+        "Export a transparent SVG or a PNG up to 2048 × 2048, in your own colors",
+        "Share a link to the exact symbol",
+        "Keyboard shortcuts",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
+      ]
+    },
+    {
       "id": "a-flower-a-day",
       "name": "A Flower A Day",
       "subtitle": "A unique watercolor flower, every day",

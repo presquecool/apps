@@ -533,6 +533,35 @@
       ]
     },
     {
+      "id": "gravity-shift",
+      "name": "Gravity Shift",
+      "subtitle": "Turn the room. Keep the crate between you and the laser.",
+      "description": "Guide a robot to the yellow airlock in 30 gravity puzzles. Each quarter turn sends the robot and every loose crate tumbling together.",
+      "longDescription": "A crate makes a good shield until you turn the room and it falls away. Push it into the beam, climb onto it or use a wall to keep it in place. The first room takes two moves. By the time you reach the Gravity Core, you’ll be planning where three crates will land. Undo a bad fall, even after a laser hit, or ask for one move from your current position.",
+      "icon": "https://presque.cool/gravity-shift/icons/icon-512.png",
+      "category": ["web", "games"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/gravity-shift",
+      "homepage": "https://presque.cool/gravity-shift/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/gravity-shift/core-airlock.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/gravity-shift/scaffold.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/gravity-shift/mobile-chain-reaction.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "30 puzzles across five sectors of Axis Station",
+        "Undo up to 50 moves, including a fall into a laser",
+        "Hints based on the current positions of the robot and crates",
+        "Share a room with someone who has unlocked it",
+        "Keyboard and touch controls, high contrast and reduced motion",
+        "Available in English, French and German",
+        "Installable and playable offline after the first visit"
+      ]
+    },
+    {
       "id": "grid4",
       "name": "Grid4",
       "subtitle": "Minimalist 4x4 puzzle card game",

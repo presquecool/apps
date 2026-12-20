@@ -1039,6 +1039,35 @@
       ]
     },
     {
+      "id": "puzzle-gallery",
+      "name": "Puzzle Gallery",
+      "subtitle": "Painted by logic",
+      "description": "Match colours along edges and at corners to finish a geometric painting, then hang it in your gallery.",
+      "longDescription": "Four pieces make a red circle on a blue and white canvas. Finish the first painting and you’ll recognise the app icon. Thirty paintings hang across three rooms, and each one can be solved by deduction alone. Stars open the next room. Finish without a hint or a second thought and the painting earns the Perfect mark. Send a friend the link with your time to beat.",
+      "icon": "https://presque.cool/puzzle-gallery/icons/icon-512.png",
+      "category": ["web", "games", "graphics-design"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/puzzle-gallery",
+      "homepage": "https://presque.cool/puzzle-gallery/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/studio.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/gallery.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/puzzle-gallery/mobile-perfect.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Solve 30 paintings across three gallery rooms",
+        "Earn up to three stars per painting, and the Perfect mark with no hints or corrections",
+        "Challenge a friend with a link that carries your time",
+        "Use pattern guides to tell colours apart",
+        "Save a painting as a PNG, framed or on its own, or as a phone wallpaper",
+        "Play offline after the first visit",
+        "Available in English and French"
+      ]
+    },
+    {
       "id": "radial-clock",
       "name": "Radial Clock",
       "subtitle": "Time as concentric rings",

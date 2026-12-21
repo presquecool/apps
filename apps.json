@@ -278,6 +278,38 @@
       ]
     },
     {
+      "id": "cinewise",
+      "name": "Cinewise",
+      "subtitle": "Film casts and release dates",
+      "description": "Name an actor in Cast or put films in release order in Timeline. Play Classic or take on the two daily challenges.",
+      "longDescription": "Save Robert De Niro for later? Ray Liotta gets you through Goodfellas, and Sharon Stone gets you through Casino. You still have De Niro for Raging Bull. In Cast, you can only use each name once. In Timeline, you start with two films and their release years. Place five more films between them or on either side. Each new date gives you another clue for the next film.",
+      "icon": "https://playcinewise.com/icons/icon-512.png",
+      "category": [
+        "web",
+        "games",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "A modern browser and an internet connection",
+      "price": "Free",
+      "github": "https://github.com/presquecool/cinewise",
+      "homepage": "https://playcinewise.com/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/home.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/classic-search.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/timeline.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/mobile-daily.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Play Classic with three lives in either game",
+        "Try the same 20 films in Cast and two timelines as everyone else each day",
+        "Share your score without revealing the films",
+        "Resume a game and check your stats on the same device",
+        "Play in English or French without signing up"
+      ]
+    },
+    {
       "id": "clack",
       "name": "Clack///",
       "subtitle": "A wall of 132 flaps and a dot matrix",

@@ -1354,6 +1354,35 @@
       ]
     },
     {
+      "id": "sunlap",
+      "name": "Sunlap",
+      "subtitle": "One lap around the Sun, every year",
+      "description": "Drag Earth to your birthday or watch the planets move through a whole year in 30 seconds. The Moon changes phase along the way.",
+      "longDescription": "The December solstice sits at the top of the dial. January 1 is a few ticks farther along. Jump to the solstice and see how much of the year is left. Switch on the lunar calendar to find a full moon, then add a date of your own. For a quieter view, hide the controls and leave the planets running on local time.",
+      "icon": "https://presque.cool/sunlap/icons/icon-512.png",
+      "category": ["web", "utilities", "lifestyle"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/sunlap",
+      "homepage": "https://presque.cool/sunlap/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/sunlap/year-clock.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/sunlap/dial-only.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/sunlap/mobile-moon.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Eight planets with approximate positions from 2025 to 2050",
+        "Equinoxes, solstices and lunar phases in local time",
+        "Independent solar, lunar and civil layers",
+        "Personal dates stored on your device, with optional yearly repeats",
+        "Keyboard controls, high contrast and reduced motion",
+        "English and French",
+        "Works offline after the first visit"
+      ]
+    },
+    {
       "id": "trace",
       "name": "Tracé",
       "subtitle": "Draw a portrait with light and ink",

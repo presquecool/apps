@@ -280,9 +280,9 @@
     {
       "id": "cinewise",
       "name": "Cinewise",
-      "subtitle": "Film casts and release dates",
-      "description": "Name an actor in Cast or put films in release order in Timeline. Play Classic or take on the two daily challenges.",
-      "longDescription": "Save Robert De Niro for later? Ray Liotta gets you through Goodfellas, and Sharon Stone gets you through Casino. You still have De Niro for Raging Bull. In Cast, you can only use each name once. In Timeline, you start with two films and their release years. Place five more films between them or on either side. Each new date gives you another clue for the next film.",
+      "subtitle": "Five movie trivia games",
+      "description": "Name an actor in Cast, put films in release order in Timeline, or link two actors in Connect. Filmography and Grid are in there too.",
+      "longDescription": "Save Robert De Niro for later? Ray Liotta gets you through Goodfellas, and Sharon Stone gets you through Casino. You still have De Niro for Raging Bull. In Cast, you can only use each name once. Timeline asks where a film goes between two others. Filmography shows two of an actor’s films and hides three more. In Grid, each square needs a film that fits its row and its column. Connect gives you Kate Winslet and Brad Pitt, who share no film in the catalogue. Leonardo DiCaprio links them.",
       "icon": "https://playcinewise.com/icons/icon-512.png",
       "category": [
         "web",
@@ -296,17 +296,17 @@
       "homepage": "https://playcinewise.com/",
       "screenshots": [
         "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/home.jpg",
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/classic-search.jpg",
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/timeline.jpg",
-        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/mobile-daily.jpg"
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/cast.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/connect.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/cinewise/mobile-grid.jpg"
       ],
       "language": "TypeScript",
       "features": [
-        "Play Classic with three lives in either game",
-        "Try the same 20 films in Cast and two timelines as everyone else each day",
+        "Play five games, each with three lives",
+        "Get film titles in English or French",
         "Share your score without revealing the films",
         "Resume a game and check your stats on the same device",
-        "Play in English or French without signing up"
+        "Play without signing up"
       ]
     },
     {

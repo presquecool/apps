@@ -1558,6 +1558,34 @@
       ]
     },
     {
+      "id": "wikipoker",
+      "name": "WikiPoker",
+      "subtitle": "Poker with encyclopedia subjects",
+      "description": "Keep the cards that have something in common. The rarer the link, the more it pays.",
+      "longDescription": "You get five cards and up to two swaps. Tennis and Björn Borg make a pair. So do two people born in the same decade. At the end, the game shows the best hand you could have reached. There is one challenge a day, the same for everyone. The cards are in French.",
+      "icon": "https://presque.cool/wikipoker/icons/icon-512.png",
+      "category": ["web", "games", "entertainment"],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/wikipoker",
+      "homepage": "https://presque.cool/wikipoker/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/home.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/table.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/result.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/wikipoker/mobile-table.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "1,000 cards and 435 credited photos",
+        "Free play and a daily challenge",
+        "Best possible hand shown after each game",
+        "Games and statistics stay on your device",
+        "Works offline after the first visit"
+      ]
+    },
+    {
       "id": "wow-signal",
       "name": "Wow! Signal",
       "subtitle": "Animated prints from an alien computer",

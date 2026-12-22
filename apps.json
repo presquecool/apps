@@ -824,6 +824,40 @@
       ]
     },
     {
+      "id": "lvmhell",
+      "name": "LVMHell",
+      "subtitle": "Run a luxury empire and let others pay for it",
+      "description": "An incremental satire about a luxury group. Hire interns, buy a solid gold toilet seat, then clean up the pollution or run an ad with a forest on it.",
+      "longDescription": "You collect a few euros by hand, then hire an intern. Soon the factories pollute, the staff gets unhappy and production drops. You can repair the damage. You can also pay €1M for the “Our Planet First” campaign, which hides 75% of the pollution penalty for an hour and doubles the price of green infrastructure. Once you have earned €1T, pass the baton to the next CEO, who gets rich faster. Buying everything takes about four hours.",
+      "icon": "https://presque.cool/lvmhell/icons/icon-512.png",
+      "category": [
+        "web",
+        "games",
+        "entertainment"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/lvmhell",
+      "homepage": "https://presque.cool/lvmhell/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/empire.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/campaigns.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/vanity.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/lvmhell/mobile-empire.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "114 purchases, from the unpaid intern to the arms industry",
+        "14 greenwashing and pinkwashing campaigns, with their price and risk shown up front",
+        "A report on each CEO, and a heritage that speeds up the next one",
+        "93 achievements",
+        "Saves on your device, with export and import",
+        "Available in English and French",
+        "Installable and playable offline after the first visit"
+      ]
+    },
+    {
       "id": "margin-doodles",
       "name": "margin doodles",
       "subtitle": "Ballpoint doodles on notebook paper",
@@ -1011,6 +1045,40 @@
         "Victory by connecting your edge to the opposite side",
         "Available in English, French, and German",
         "Offline play on one device or against the computer"
+      ]
+    },
+    {
+      "id": "once",
+      "name": "Once.",
+      "subtitle": "A journal that grows flowers",
+      "description": "Write a few lines about your day and a flower made of text characters grows in its place. A whole month fits on one screen.",
+      "longDescription": "Every memory gets its own flower, picked by you or drawn by chance among those in season. A past day without a memory leaves three dots of soil. Read the month as a garden or as a list, search the whole journal, and save a picture of a month that shows the flowers and never your words. Your memories stay on your device and there is no account. They are not encrypted.",
+      "icon": "https://presque.cool/once/icons/icon-512.png",
+      "category": [
+        "web",
+        "lifestyle",
+        "productivity"
+      ],
+      "platform": "Web",
+      "requirements": "Any modern browser",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/once/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/once/june-garden.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/once/memory.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/once/mobile-night.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "26 flowers drawn in text characters",
+        "One month per screen, as a garden or as a list",
+        "Search through every memory",
+        "Picture of a month to save or share, without your texts",
+        "JSON backup that never overwrites a memory",
+        "Light and dark themes",
+        "English, French and German",
+        "Works offline after the first visit"
       ]
     },
     {
@@ -1439,6 +1507,40 @@
         "Animate the face or the light in a 48-frame GIF",
         "Available in English and French",
         "Works offline once the portrait model is cached"
+      ]
+    },
+    {
+      "id": "tvacard",
+      "name": "TVA Credential ID Card",
+      "subtitle": "Your portrait on Loki’s TVA card",
+      "description": "Spin a TVA ID card in 3D, set its number, put your own portrait on it and download the picture.",
+      "longDescription": "Loki’s card from Avengers: Doomsday, redrawn as a vector and embossed on both sides. Flick it to see the circuit tree on the back, or tilt your phone and watch the light move. Take a portrait with the camera or choose a picture. It stays on your device and is gone when you reload the page. This is a fan site. It is not hosted, operated, or sponsored by Marvel Studios, The Walt Disney Company or any of their affiliates.",
+      "icon": "https://presque.cool/tvacard/icons/icon-512.png",
+      "category": [
+        "web",
+        "entertainment",
+        "graphics-design"
+      ],
+      "platform": "Web",
+      "requirements": "Modern browser. Camera access is optional.",
+      "price": "Free",
+      "github": "https://github.com/presquecool/apps",
+      "homepage": "https://presque.cool/tvacard/",
+      "screenshots": [
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/tvacard/card-front.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/tvacard/card-back.jpg",
+        "https://raw.githubusercontent.com/presquecool/apps/main/docs/screenshots/tvacard/mobile-card.jpg"
+      ],
+      "language": "TypeScript",
+      "features": [
+        "Card to spin by touch, mouse or keyboard",
+        "Tilt control on phones with motion sensors",
+        "Eleven-digit ID you can change",
+        "Portrait from the camera or a picture file",
+        "PNG of both sides to download, or share on supported devices",
+        "High contrast option",
+        "Available in English and French",
+        "Installable and available offline after the first visit"
       ]
     },
     {

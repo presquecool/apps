@@ -28,6 +28,11 @@ Edit `apps.json` and follow the existing structure. Required fields per app:
 
 Optional: `icon`, `iconEmoji`, `longDescription`, `features`, `language`.
 
+Add desktop or mobile captures as JPEG files in `docs/screenshots/<id>/`.
+List their public raw GitHub URLs in the optional `screenshots` array.
+
+In the Local Sites workspace, run `pnpm check:app-catalog` after editing the catalogue. It checks project status, addresses, advertised interface languages and local screenshot files. The full workspace check also runs it.
+
 ## Icons
 
 When `icon` is `null`, WVW auto-generates a skeuomorphic icon using the `iconEmoji` fallback. To use a custom icon, set `icon` to a direct URL (PNG or SVG, 512x512 recommended).
